@@ -1,0 +1,8 @@
+
+import { commandExplore } from "./command_explore.js";
+
+explore: {
+  name: "explore",
+  description: "Explore a location area",
+  callback: commandExplore,
+},
